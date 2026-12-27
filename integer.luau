@@ -1,7 +1,7 @@
 --!optimize 2
 --!native
 
-const DOUBLE_PRECISION_WARNING = false
+const DOUBLE_PRECISION_WARNING = true
 const ALLOW_NUMBER_IN_CREATE = true
 
 local int64 = {}
