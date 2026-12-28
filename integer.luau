@@ -7,7 +7,7 @@ const ALLOW_NUMBER_IN_CREATE = true
 local int64 = {}
 local int64_mt = {}
 
-int64_mt.__index = int64
+int64_mt.__index = int64_mt
 
 export type Int64 = {
 	lo: number,
